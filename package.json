@@ -1,6 +1,6 @@
 {
   "name": "chromium-cdp-mcp",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "MCP server (TypeScript) that drives ANY Chromium-based browser (Chrome, Edge, Brave, Opera, Vivaldi, plain Chromium, headless launchers) over the Chrome DevTools Protocol. Pass any --remote-debugging-port and get full automation: navigate, click, fill, scroll, screenshot, evaluate, cross-origin iframe support.",
   "type": "module",
   "main": "dist/server.js",
@@ -16,8 +16,18 @@
     "build": "tsc",
     "start": "node dist/server.js",
     "dev": "tsx src/server.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/undetectable-io/chromium-cdp-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/undetectable-io/chromium-cdp-mcp/issues"
+  },
+  "homepage": "https://github.com/undetectable-io/chromium-cdp-mcp#readme",
+  "author": "undetectable.io (https://undetectable.io)",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
     "zod": "^3.23.8"
@@ -36,8 +46,16 @@
     "chrome-devtools-protocol",
     "cdp",
     "chromium",
+    "chrome",
+    "edge",
+    "brave",
     "browser-automation",
-    "puppeteer-alternative"
+    "web-scraping",
+    "puppeteer-alternative",
+    "playwright-alternative",
+    "antidetect",
+    "ai-agent",
+    "claude"
   ],
   "license": "MIT"
 }
